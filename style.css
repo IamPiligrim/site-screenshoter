@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 220px;
+  padding: 16px;
+  font-family: sans-serif;
+  background: #1e1e2e;
+  color: #cdd6f4;
+}
+
+#capture-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #89b4fa;
+  color: #1e1e2e;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+#capture-btn:hover {
+  background: #74c7ec;
+}
+
+#capture-btn:active {
+  background: #89dceb;
+}
+
+#status {
+  margin-top: 1px;
+  font-size: 12px;
+  text-align: center;
+  color: #a6e3a1;
+  min-height: 16px;
+}
+
+#version {
+  margin-top: 4px;
+  font-size: 11px;
+  text-align: center;
+  color: #45475a;
+}

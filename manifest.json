@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "SiteScreen",
+  "version": "0.1.0",
+  "description": "Capture a screenshot of the current tab and copy it to the clipboard",
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Take screenshot",
+    "default_icon": "icon.svg"
+  },
+  "permissions": [
+    "activeTab",
+    "clipboardWrite"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "strict_min_version": "109.0"
+    }
+  }
+}
